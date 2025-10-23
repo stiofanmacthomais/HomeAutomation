@@ -12,6 +12,8 @@ This project uses an **ESP32-C3** microcontroller along with three environmental
 
 ## Wiring
 
+![Photo of wiring on breadboard](./ESP32_wiring.jpg)
+
 - **ESP32-C3 to Sensors:**
   - **BME280** (I2C interface):
     - **SDA** (Green) to **Pin 8**
