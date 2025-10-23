@@ -33,7 +33,7 @@ sensor:
   # BME280 Sensor
   - platform: bme280_i2c
     address: 0x76
-    update_interval: 1s
+    update_interval: 5s
     temperature:
       name: "Temperature"
       id: temp_sensor
@@ -47,7 +47,7 @@ sensor:
   # SGP30 Sensor
   - platform: sgp30
     address: 0x58
-    update_interval: 1s
+    update_interval: 5s
     eco2:
       name: "eCO2"
       id: sgp30_eco2
