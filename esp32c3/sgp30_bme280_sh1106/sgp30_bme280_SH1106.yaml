@@ -5,8 +5,8 @@ esphome:
 esp32:
   board: esp32-c3-devkitm-1
   framework:
-    type: arduino  
-    
+    type: arduino
+
 # Enable logging
 logger:
 
@@ -30,7 +30,7 @@ i2c:
   id: bus_a
 
 sensor:
-# BME280 Sensor
+  # BME280 Sensor
   - platform: bme280_i2c
     address: 0x76
     update_interval: 1s
@@ -44,7 +44,7 @@ sensor:
       name: "Humidity"
       id: humidity_sensor
 
-# SGP30 Sensor
+  # SGP30 Sensor
   - platform: sgp30
     address: 0x58
     update_interval: 1s
@@ -57,7 +57,6 @@ sensor:
       id: sgp30_tvoc
       unit_of_measurement: ppb
 
-
 display:
   - platform: ssd1306_i2c
     model: "SH1106 128x64"
@@ -67,8 +66,8 @@ display:
       it.printf(0, 0, id(font1),  "Temp:  %.1f°C", id(temp_sensor).state);
       it.printf(0, 12, id(font1), "Humd:  %.1f%%", id(humidity_sensor).state);
       it.printf(0, 24, id(font1), "Pres:  %.1f hPa", id(pressure_sensor).state);
-      it.printf(0, 36, id(font1), "Tvoc:  %.1f ppb", id(sgp30_tvoc).state);
-      it.printf(0, 48, id(font1), "Co2 :  %.1f ppm", id(sgp30_eco2).state);
+      it.printf(0, 36, id(font1), "Tvoc:  %.0f ppb", id(sgp30_tvoc).state);
+      it.printf(0, 48, id(font1), "Co2 :  %.0f ppm", id(sgp30_eco2).state);
 
 font:
   - file: "gfonts://Roboto"
