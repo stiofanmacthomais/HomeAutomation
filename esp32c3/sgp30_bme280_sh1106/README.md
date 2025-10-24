@@ -1,6 +1,6 @@
 # ESPHome Configuration for Environmental Sensor
 
-This project uses an **ESP32-C3** microcontroller along with three environmental sensors to monitor temperature, humidity, CO2, TVOCs, and pressure. The data is displayed on a small OLED screen using the **SSD1306** driver.
+This project uses an **ESP32-C3** super-mini microcontroller along with three environmental sensors to monitor temperature, humidity, CO2, TVOCs, and pressure. The data is displayed on a small OLED screen using the **SSD1306** driver.  Code is provided for use with the Arduino IDE, though I haven't added anything to push the data to MQTT at this point. The other file is a configuration for ESPHome which can be used standalone or through Home Assisant. 
 
 ## Bits and pieces needed
 
